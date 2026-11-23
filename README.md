@@ -80,8 +80,8 @@ The Proxy is distributed as a Heroku-deployable Docker image. Once deployed, you
 First, clone this repository to your local machine.
 
 ```sh
-git clone https://github.com/hirefire/logdrain.proxy.git hirefire.logdrain.proxy
-cd hirefire.logdrain.proxy
+git clone https://github.com/hirefire/hirefire-logdrain-proxy.git
+cd hirefire-logdrain-proxy
 ```
 
 As you'll be deploying a Docker image, use the Container stack instead of the Heroku stack. Replace `[COMPANY]` with your preferred name.
