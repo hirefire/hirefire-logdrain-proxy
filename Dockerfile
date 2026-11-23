@@ -1,1 +1,1 @@
-FROM hirefire/logdrain.proxy:1.1.3
+FROM hirefire/logdrain.proxy:1.1.4
