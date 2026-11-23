@@ -119,7 +119,7 @@ heroku apps:info
 Copy the **Web URL** from the output and use it to add a drain.
 
 ```sh
-heroku drains:add https://YOUR_PROXY_WEB_URL -a YOUR_APPLICATION
+heroku drains:add YOUR_PROXY_WEB_URL -a YOUR_APPLICATION
 ```
 
 If your application is actively generating logs, check the logs of the Proxy to see `ignored`/`proxied` entries. The `ignored` entries are discarded by the Proxy, while `proxied` entries are successfully sent to the Logdrain.
