@@ -51,7 +51,7 @@ There is no need to deploy one Proxy for each application. Multiple applications
 
 ### Scalability
 
-In the event of an exceptionally large volume of logs, whether from one or multiple applications, you can scale the Proxy horizontally:
+In the event of an exceptionally large volume of logs, whether from one or multiple applications, you can scale the Proxy horizontally (on Standard-1X or larger, since Heroku runs at most one Basic dyno per process type):
 
 ```sh
 heroku ps:scale web=2
